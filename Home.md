@@ -20,3 +20,12 @@
 | [HU<<018>>](HU<<AAA>>) | << Búsqueda y Exploración de Perfiles  >> | <<Como usuario, quiero poder establecer alertas de empleo,para recibir notificaciones automáticas de nuevas oportunidades relevantes.   >> | @Usuario    |
 | [HU<<019>>](HU<<AAA>>) | << búsqueda y exploración de perfiles>> | <<Como usuario, quiero poder establecer palabras clave, para recibir notificaciones automáticas de nuevas oportunidades relevantes >> | @Usuario    | 
 | [HU<<020>>](HU<<AAA>>) | << búsqueda y exploración de perfiles>> | <<Como usuario, quiero poder establecer alertas de empleo basadas en la ubicación para recibir notificaciones automáticas de nuevas oportunidades relevantes>> | @Usuario    | 
+
+
+
+
+# DIAGRAMA DE CLASES
+
+
+![image](https://github.com/user-attachments/assets/3146ef49-3465-4bf4-ae5f-a25215e9cdec)
+
