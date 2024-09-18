@@ -1,5 +1,5 @@
-| Identificador          | Nombre       | Descripción     | Responsable | 
-|------------------------|--------------|-----------------|-------------|
+| Identificador          | Nombre       | Descripción     | 
+|------------------------|--------------|-----------------|
 | [HU<<001>>](HU<<001>>) | << Registro y Autenticación de Usuarios>> | <<Como nuevo usuario, quiero poder registrarme utilizando mi correo electrónico>> | @Usuario    | 
 | [HU<<002>>](HU<<AAA>>) | << Registro y Autenticación de Usuarios>> | <<Como usuario registrado, quiero poder autenticarme de manera segura>> 
 | [HU<<003>>](HU<<AAA>>) | << Registro y Autenticación de Usuarios>> | <<Como usuario que olvidó su contraseña, quiero poder recuperarla fácilmente, para no perder el acceso a mi cuenta>> | @Usuario    |
