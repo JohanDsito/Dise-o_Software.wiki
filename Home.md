@@ -1,14 +1,13 @@
 # Historias de usuario
 
-<html>
-<body>
-<!--StartFragment-->
-Código | Nombre | Descripción | Responsable
--- | -- | -- | --
-HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
+
+
+***
+
+HU001 | <<Como nuevo usuario, quiero poder registrarme utilizando mi correo electrónico>> | 
 HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
 HU<<AAA>> | <<Nombre>> | <<Descripción>> | @usuario
 
-<!--EndFragment-->
-</body>
-</html>
+
+
+***
