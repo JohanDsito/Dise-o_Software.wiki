@@ -198,11 +198,3 @@ HU069 | Como usuario, quiero poder compartir una publicación en otras   redes s
 
 </html>
 
-* Diagrama de Contexto
-
-![image](https://github.com/user-attachments/assets/c4c10e55-a05b-4679-bbec-dd2e4e01c6c2)
-
-* Diagrama de Clases
-
-![diseño_software (1)](https://github.com/user-attachments/assets/33c5db81-6bc1-4246-afad-23495303a44c)
-
