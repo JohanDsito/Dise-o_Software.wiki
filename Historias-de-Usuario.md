@@ -117,7 +117,7 @@ td
 word-wrap:break-word'>
 
 
-ID | DESCRIPCION | MODULO
+ID | DESCRIPCION | NOMBRE
 -- | -- | --
 HU001 | Como usuario, quiero poder registrarme con mi dirección de   correo electrónico para crear una cuenta. | Registro y Autenticación de Usuarios
 HU002 | Como   usuario, quiero que se valide el formato de mi correo electrónico para   asegurar que es válido. | Registro y Autenticación de Usuarios
